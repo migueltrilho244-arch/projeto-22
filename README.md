@@ -1,1 +1,1 @@
-# projeto-22
+# slider-de-imagens-pj-22
